@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GiTec — Sound &amp; Lights Technical Support</title>
+  <meta name="description" content="Soluciones integrales para eventos: DJs profesionales, sonido, iluminación y efectos especiales." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ NAV ═══ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo">
+        <img src="assets/img/logo.JPG" alt="GiTec Logo" />
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#inicio"   class="nav__link">Inicio</a>
+        <a href="#nosotros" class="nav__link">Nosotros</a>
+        <a href="#eventos"  class="nav__link">Eventos</a>
+        <a href="#staff"    class="nav__link">Staff</a>
+        <a href="#contacto" class="nav__link nav__link--cta">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <span class="theme-toggle__icon theme-toggle__sun">☀</span>
+          <span class="theme-toggle__icon theme-toggle__moon">☾</span>
+        </button>
+        <button class="nav__burger" id="burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════ HERO ═══ -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg" style="background-image:url('assets/img/portada.jpeg')"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <p class="hero__label reveal">Sound &amp; Lights Technical Support</p>
+      <h1 class="hero__title reveal">
+        Creamos <em>experiencias únicas</em><br />
+        con música, sonido e iluminación.
+      </h1>
+      <div class="hero__actions reveal">
+        <a href="#eventos" class="btn btn--primary">Ver Eventos</a>
+        <a href="#contacto" class="btn btn--ghost">Consultanos</a>
+      </div>
+    </div>
+
+    <a href="#nosotros" class="hero__scroll" aria-label="Scroll">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════ NOSOTROS ═══ -->
+  <section class="about" id="nosotros">
+    <div class="about__inner container">
+
+      <div class="about__text">
+        <span class="section-label reveal">Quiénes somos</span>
+        <h2 class="section-title reveal">
+          Pasión por el sonido.<br />
+          <em>Obsesión</em> por el detalle.
+        </h2>
+        <p class="about__body reveal">
+          Somos una empresa dedicada a brindar soluciones integrales para eventos, combinando experiencia musical con la mejor tecnología en sonido, iluminación y efectos.
+        </p>
+        <p class="about__body reveal">
+          Contamos con un equipo de DJs profesionales y técnicos altamente capacitados, con más de 10 años de experiencia en el rubro.
+        </p>
+        <ul class="about__list reveal">
+          <li>
+            <span class="about__list-icon">◈</span>
+            Musicalización profesional de eventos
+          </li>
+          <li>
+            <span class="about__list-icon">◈</span>
+            Alquiler y venta de técnica: sonido, iluminación, estructuras y efectos especiales
+          </li>
+          <li>
+            <span class="about__list-icon">◈</span>
+            Asesoramiento personalizado para cada tipo de evento
+          </li>
+        </ul>
+      </div>
+
+      <div class="about__visual reveal">
+        <div class="about__img-wrap">
+          <img src="assets/img/boda.jpeg" alt="Setup profesional GiTec" loading="lazy" />
+          <div class="about__img-deco"></div>
+        </div>
+        <div class="about__stat-cards">
+          <div class="stat-card">
+            <span class="stat-card__num">+10</span>
+            <span class="stat-card__label">Años de experiencia</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num">500+</span>
+            <span class="stat-card__label">Eventos realizados</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num">100%</span>
+            <span class="stat-card__label">Clientes satisfechos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ EVENTOS ═══ -->
+  <section class="events" id="eventos">
+    <div class="container">
+      <span class="section-label reveal">Lo que hacemos</span>
+      <h2 class="section-title reveal">Nuestros <em>Eventos</em></h2>
+    </div>
+
+    <!-- Corporativos -->
+    <div class="events__block container">
+      <div class="events__block-header reveal">
+        <span class="events__tag">Corporativos</span>
+        <p class="events__desc">Proveemos sonido, DJs y técnica profesional para empresas que buscan el más alto nivel.</p>
+      </div>
+      <div class="events__grid">
+        <div class="event-card reveal" style="background-image:url('assets/img/corp.jpg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🏢</span>
+            <h3>Fiestas de Fin de Año</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/portada2.jpeg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🚀</span>
+            <h3>Lanzamientos de Productos</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/corp.jpg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🎤</span>
+            <h3>Conferencias y Ferias</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/bahia.jpg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🎯</span>
+            <h3>Activaciones de Marca</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sociales -->
+    <div class="events__block container" style="margin-top:4rem">
+      <div class="events__block-header reveal">
+        <span class="events__tag events__tag--social">Sociales</span>
+        <p class="events__desc">Acompañamos los mejores momentos de tu vida con música, luz y emoción.</p>
+      </div>
+      <div class="events__grid">
+        <div class="event-card reveal" style="background-image:url('assets/img/boda.jpeg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">💍</span>
+            <h3>Casamientos</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/portada.jpeg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🎂</span>
+            <h3>Cumpleaños</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/bahia.jpg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🎓</span>
+            <h3>Egresos</h3>
+          </div>
+        </div>
+        <div class="event-card reveal" style="background-image:url('assets/img/marina.jpg')">
+          <div class="event-card__overlay"></div>
+          <div class="event-card__content">
+            <span class="event-card__icon">🎉</span>
+            <h3>Fiestas Privadas</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ STAFF ═══ -->
+  <section class="staff" id="staff">
+    <div class="container">
+      <span class="section-label reveal">El equipo</span>
+      <h2 class="section-title reveal">Nuestro <em>Staff</em></h2>
+      <p class="staff__subtitle reveal">DJs profesionales con estilo, técnica y pasión en cada evento.</p>
+    </div>
+
+    <div class="staff__grid container">
+
+      <div class="dj-card reveal">
+        <div class="dj-card__img-wrap">
+          <img src="assets/img/gabi.JPG" alt="DJ Gabi" loading="lazy" />
+          <div class="dj-card__shine"></div>
+        </div>
+        <div class="dj-card__info">
+          <h3 class="dj-card__name">Gabriel Ignacio</h3>
+          <!-- <span class="dj-card__genre">House · Electrónica · Eventos</span> -->
+        </div>
+      </div>
+
+      <div class="dj-card reveal">
+        <div class="dj-card__img-wrap">
+          <img src="assets/img/axel2.jpeg" alt="DJ Axel" loading="lazy" />
+          <div class="dj-card__shine"></div>
+        </div>
+        <div class="dj-card__info">
+          <h3 class="dj-card__name">Axel Villanueva</h3>
+          <!-- <span class="dj-card__genre">Eventos Sociales · Pop · Reggaeton</span> -->
+        </div>
+      </div>
+
+      <div class="dj-card reveal">
+        <div class="dj-card__img-wrap">
+          <img src="assets/img/joel2.jpg" alt="DJ Joel" loading="lazy" />
+          <div class="dj-card__shine"></div>
+        </div>
+        <div class="dj-card__info">
+          <h3 class="dj-card__name">Joel Galeano</h3>
+          <!-- <span class="dj-card__genre">Corporativos · Tech House · Remix</span> -->
+        </div>
+      </div>
+
+      <div class="dj-card reveal">
+        <div class="dj-card__img-wrap">
+          <img src="assets/img/nico.jpg" alt="DJ Nico" loading="lazy" />
+          <div class="dj-card__shine"></div>
+        </div>
+        <div class="dj-card__info">
+          <h3 class="dj-card__name">Nicolas Lopez</h3>
+          <!-- <span class="dj-card__genre">Eventos Privados · Música en vivo</span> --> 
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CONTACTO ═══ -->
+  <section class="contact" id="contacto">
+    <div class="contact__inner container">
+
+      <div class="contact__text">
+        <span class="section-label reveal">Hablemos</span>
+        <h2 class="section-title reveal">¿Tenés un evento?<br /><em>Contanos.</em></h2>
+        <p class="contact__body reveal">
+          Cotizá tu evento sin compromiso. Nuestro equipo te responde a la brevedad con una propuesta a medida.
+        </p>
+
+        <div class="contact__channels reveal">
+          <a href="https://wa.me/5491132176808" target="_blank" rel="noopener" class="channel-btn channel-btn--wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+          <a href="mailto:gitecsoportetecnico@gmail.com" class="channel-btn channel-btn--mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+          <a href="https://www.instagram.com/accounts/login/?next=%2Fgiteceventos&source=omni_redirect" target="_blank" rel="noopener" class="channel-btn channel-btn--ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="contact__visual reveal">
+        <img src="assets/img/portada3.jpeg" alt="Evento GiTec" loading="lazy" />
+        <div class="contact__visual-deco"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer__inner container">
+      <img src="assets/img/logo.JPG" alt="GiTec" class="footer__logo" />
+      <p class="footer__copy">© 2025 GiTec — Sound &amp; Lights Technical Support. Todos los derechos reservados.</p>
+      <nav class="footer__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#staff">Staff</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5491100000000" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
